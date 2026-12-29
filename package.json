@@ -1,0 +1,16 @@
+{
+  "name": "@vikramkar0/ui-audit",
+  "version": "0.1.0",
+  "description": "Headless walkthrough that grades every screen a signed-in seat can reach: contrast sampled from pixels, tap targets, labels, focus, layout drift, dead buttons.",
+  "type": "module",
+  "bin": { "ui-audit": "bin/ui-audit.mjs" },
+  "files": ["bin", "README.md", "LICENSE"],
+  "engines": { "node": ">=20" },
+  "scripts": { "selftest": "node bin/ui-audit.mjs --selftest" },
+  "keywords": ["accessibility", "wcag", "headless", "chromium", "qa", "contrast", "frontend", "audit"],
+  "license": "MIT",
+  "dependencies": {
+    "playwright-core": "^1.49.1",
+    "pngjs": "^7.0.0"
+  }
+}
